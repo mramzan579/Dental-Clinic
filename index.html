@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dental Clinic | Expert Patient Care</title>
+    <meta name="description" content="Experience pain-free, premium dental care. Book your free consultation today for cosmetic dentistry, implants, and emergency services.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Premium Dental Clinic">
+    <meta property="og:description" content="High-quality dental care in a comfortable environment.">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Premium Dental Clinic">
+    <meta name="twitter:description" content="Pain-free, premium dental care.">
+    
+    <!-- Schemas -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dentist",
+      "name": "Premium Dental Clinic",
+      "image": "",
+      "@id": "",
+      "url": "",
+      "telephone": "+1234567890",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Smile Avenue",
+        "addressLocality": "Cityville",
+        "addressRegion": "ST",
+        "postalCode": "12345",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "Does root canal hurt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "With modern anesthesia, a root canal is no more painful than a regular filling."
+        }
+      }]
+    }
+    </script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sticky Top Info Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-info">
+                <span><i class="fas fa-map-marker-alt"></i> 123 Smile Avenue, Cityville</span>
+                <span><i class="fas fa-clock"></i> Mon-Fri: 9am - 6pm</span>
+            </div>
+            <div class="top-bar-social">
+                <a href="#" class="btn btn-warning" style="padding: 0.25rem 1rem; font-size: 0.75rem;">Emergency: 24/7 Support</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-tooth"></i> PremiumDental
+            </a>
+            <nav class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#cost-estimator">Pricing</a>
+                <a href="#contact" class="btn btn-primary" data-modal-target="appointmentModal">Book Appointment</a>
+            </nav>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Floating CTAs -->
+    <div class="floating-ctas">
+        <a href="#" class="float-btn float-whatsapp" title="WhatsApp Us"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:+1234567890" class="float-btn float-call" title="Call Us"><i class="fas fa-phone"></i></a>
+    </div>
+
+    <!-- Quick Appt Widget -->
+    <div class="quick-appt-widget" data-modal-target="appointmentModal" style="cursor: pointer;">
+        <i class="far fa-calendar-check"></i>
+        <div class="text">
+            <strong>Book a Visit</strong>
+            <span>Takes 60 seconds</span>
+        </div>
+    </div>
+
+    <!-- Mobile CTA Bar -->
+    <div class="mobile-cta-bar">
+        <div class="mobile-cta-bar-grid">
+            <a href="#" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <button class="btn btn-primary" data-modal-target="appointmentModal"><i class="far fa-calendar-alt"></i> Book</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Pain-Free Dentistry for a Confident Smile</h1>
+                <p>Experience premium dental care in a relaxing environment. We combine advanced technology with a gentle touch.</p>
+                <div class="hero-ctas">
+                    <button class="btn btn-primary" data-modal-target="appointmentModal">Book Free Consultation</button>
+                    <a href="tel:1234567890" class="btn btn-outline"><i class="fas fa-phone"></i> 123-456-7890</a>
+                </div>
+                <div class="trust-badges-inline">
+                    <div class="badge"><i class="fas fa-star"></i> 5.0 Google Reviews</div>
+                    <div class="badge"><i class="fas fa-shield-alt"></i> Certified Experts</div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div style="background: var(--border-color); height: 400px; display: flex; align-items: center; justify-content: center; color: var(--text-muted);">
+                    [Premium Doctor Image Placeholder]
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators (Stats) -->
+    <section class="section bg-surface">
+        <div class="container stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" data-target="15" data-suffix="+">0</div>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="5000" data-suffix="+">0</div>
+                <p>Patients Treated</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="99" data-suffix="%">0</div>
+                <p>Success Rate</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="5" data-suffix=" Stars">0</div>
+                <p>Patient Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Section -->
+    <section class="section" style="background: var(--warning); color: white;">
+        <div class="container text-center" style="text-align: center;">
+            <h2 style="color: white; margin-bottom: 1rem;">Experiencing Dental Pain?</h2>
+            <p style="color: white; opacity: 0.9; margin-bottom: 2rem;">We offer same-day emergency appointments to relieve your pain immediately.</p>
+            <a href="tel:1234567890" class="btn" style="background: white; color: var(--warning); font-size: 1.25rem; padding: 1rem 2rem;"><i class="fas fa-phone-alt"></i> Call Emergency Hotline Now</a>
+        </div>
+    </section>
+
+    <!-- Fear Reduction & First Visit Guide -->
+    <section class="section bg-surface">
+        <div class="container grid-2">
+            <div>
+                <div class="section-title" style="text-align: left; margin: 0 0 2rem 0;">
+                    <span>Gentle Care</span>
+                    <h2>Afraid of the Dentist? You're Not Alone.</h2>
+                </div>
+                <p>We specialize in treating patients with dental anxiety. Our clinic is designed to be a calming, judgment-free zone.</p>
+                <ul class="fear-list">
+                    <li><i class="fas fa-check-circle"></i> <div><strong>Pain-Free Techniques:</strong> Advanced anesthesia for zero discomfort.</div></li>
+                    <li><i class="fas fa-check-circle"></i> <div><strong>Transparent Explanations:</strong> We explain everything before we begin.</div></li>
+                    <li><i class="fas fa-check-circle"></i> <div><strong>Relaxing Environment:</strong> Noise-canceling headphones and sedation options.</div></li>
+                </ul>
+            </div>
+            <div style="background: var(--background); padding: 3rem; border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
+                <h3>Your First Visit Guide</h3>
+                <div class="timeline" style="margin-top: 2rem;">
+                    <div class="timeline-item" style="margin-bottom: 1.5rem; flex-direction: row;">
+                        <div style="width: 2rem; height: 2rem; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 1rem; flex-shrink: 0;">1</div>
+                        <div><strong>Friendly Welcome:</strong> Quick, paperless check-in.</div>
+                    </div>
+                    <div class="timeline-item" style="margin-bottom: 1.5rem; flex-direction: row;">
+                        <div style="width: 2rem; height: 2rem; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 1rem; flex-shrink: 0;">2</div>
+                        <div><strong>Comprehensive Exam:</strong> Painless digital X-rays and imaging.</div>
+                    </div>
+                    <div class="timeline-item" style="flex-direction: row;">
+                        <div style="width: 2rem; height: 2rem; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 1rem; flex-shrink: 0;">3</div>
+                        <div><strong>Consultation:</strong> Honest discussion about your goals and options.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview (Cosmetic & Kids highlighted) -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-title">
+                <span>Our Expertise</span>
+                <h2>Comprehensive Dental Care</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">[General Dentistry Image]</div>
+                    <div class="service-content">
+                        <h3>General Dentistry</h3>
+                        <p>Checkups, cleanings, and preventive care.</p>
+                    </div>
+                </div>
+                <div class="service-card" style="border-color: var(--primary); box-shadow: var(--shadow-md);">
+                    <div class="service-img">[Cosmetic Image]</div>
+                    <div class="service-content">
+                        <h3 style="color: var(--primary);">Cosmetic Dentistry Showcase</h3>
+                        <p>Veneers, whitening, and complete smile makeovers.</p>
+                        <button class="btn btn-outline btn-block" style="margin-top: 1rem;" data-modal-target="appointmentModal">Book Consultation</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">[Kids Image]</div>
+                    <div class="service-content">
+                        <h3>Kids Dentistry</h3>
+                        <p>Gentle, fun, and educational care for little ones.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">[Implants Image]</div>
+                    <div class="service-content">
+                        <h3>Dental Implants</h3>
+                        <p>Permanent solutions for missing teeth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Problem Finder -->
+    <section class="section bg-surface">
+        <div class="container">
+            <div class="section-title">
+                <span>Self-Diagnosis Tool</span>
+                <h2>What's Bothering You Today?</h2>
+            </div>
+            <div class="interactive-panel" id="problem-finder">
+                <div class="panel-header">Select your symptom to see potential causes</div>
+                <div class="panel-body">
+                    <div class="options-list">
+                        <button class="option-btn active" data-value="tooth-pain">Severe Tooth Pain</button>
+                        <button class="option-btn" data-value="bleeding-gums">Bleeding Gums</button>
+                        <button class="option-btn" data-value="sensitivity">Sensitivity to Cold/Hot</button>
+                    </div>
+                    <div class="result-display">
+                        <h4 id="problem-result-title">Possible Cavity or Infection</h4>
+                        <p id="problem-result-desc">Tooth pain often indicates decay reaching the inner tooth. A consultation and X-ray are recommended.</p>
+                        <button class="btn btn-primary" style="margin-top: 1.5rem;" data-modal-target="appointmentModal">Book Checkup</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatment Cost & Duration Estimator -->
+    <section id="cost-estimator" class="section">
+        <div class="container">
+            <div class="section-title">
+                <span>Total Transparency</span>
+                <h2>Treatment Cost & Duration Guide</h2>
+            </div>
+            <div class="interactive-panel" id="cost-estimator-panel">
+                <div class="panel-body">
+                    <div class="options-list">
+                        <button class="option-btn active" data-value="scaling">Teeth Cleaning (Scaling)</button>
+                        <button class="option-btn" data-value="root-canal">Root Canal Treatment</button>
+                        <button class="option-btn" data-value="implant">Dental Implant</button>
+                    </div>
+                    <div class="result-display">
+                        <div class="cost" id="cost-value">$100 - $150</div>
+                        <div style="display: flex; gap: 2rem; margin-bottom: 1.5rem;">
+                            <div><i class="fas fa-clock" style="color: var(--primary);"></i> <strong id="time-value">45 mins</strong><br><span style="font-size:0.8rem">Duration</span></div>
+                            <div><i class="fas fa-calendar-check" style="color: var(--primary);"></i> <strong id="visits-value">1 Visit</strong><br><span style="font-size:0.8rem">Required</span></div>
+                        </div>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">*Estimates only. Final cost depends on individual assessment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatment Comparison -->
+    <section class="section bg-surface">
+        <div class="container">
+            <div class="section-title">
+                <span>Make Informed Decisions</span>
+                <h2>Compare Treatment Options</h2>
+            </div>
+            <div style="overflow-x: auto;">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Root Canal</th>
+                            <th>Tooth Extraction</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Saves Natural Tooth</td>
+                            <td><i class="fas fa-check"></i> Yes</td>
+                            <td><i class="fas fa-times"></i> No</td>
+                        </tr>
+                        <tr>
+                            <td>Prevents Bone Loss</td>
+                            <td><i class="fas fa-check"></i> Yes</td>
+                            <td><i class="fas fa-times"></i> No (unless implant placed)</td>
+                        </tr>
+                        <tr>
+                            <td>Long-term Value</td>
+                            <td>High</td>
+                            <td>Lower (Requires replacement)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Success Timeline -->
+    <section class="section bg-primary text-light">
+        <div class="container">
+            <div class="section-title">
+                <span style="color: white; opacity: 0.8;">The Journey</span>
+                <h2 style="color: white;">Patient Success Timeline</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-mouse-pointer"></i></div>
+                    <div class="timeline-content" style="color: var(--text-main);">
+                        <h3>1. Request</h3>
+                        <p>Book online in 60 seconds.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-stethoscope"></i></div>
+                    <div class="timeline-content" style="color: var(--text-main);">
+                        <h3>2. Examination</h3>
+                        <p>Comprehensive painless checkup.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-smile"></i></div>
+                    <div class="timeline-content" style="color: var(--text-main);">
+                        <h3>3. Treatment & Success</h3>
+                        <p>Walk out with a confident, healthy smile.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Smile Assessment -->
+    <section class="section">
+        <div class="container" style="max-width: 600px; text-align: center;">
+            <div class="section-title">
+                <span>Virtual Demo</span>
+                <h2>AI Smile Assessment</h2>
+            </div>
+            <div style="background: var(--surface); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+                <p style="margin-bottom: 1.5rem;">Select your main concern for an instant recommendation.</p>
+                <select class="form-control" style="margin-bottom: 1rem;">
+                    <option>Yellow or Stained Teeth</option>
+                    <option>Crooked Teeth</option>
+                    <option>Missing Teeth</option>
+                </select>
+                <button id="run-assessment" class="btn btn-primary btn-block">Analyze Smile</button>
+                <div id="assessment-result" style="display: none;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sterilization & Safety -->
+    <section class="section bg-surface">
+        <div class="container text-center" style="text-align: center;">
+            <i class="fas fa-shield-virus" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+            <h2>Uncompromising Sterilization Standards</h2>
+            <p style="max-width: 600px; margin: 0 auto;">We exceed standard safety protocols. Our clinic uses hospital-grade sterilization equipment to ensure your absolute safety during every visit.</p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container" style="max-width: 800px;">
+            <div class="section-title">
+                <span>Knowledge Center</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Does a root canal hurt? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer"><p style="margin-top:1rem;">With modern anesthesia, a root canal is highly comfortable and feels similar to getting a routine filling.</p></div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How much does a consultation cost? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer"><p style="margin-top:1rem;">We offer a free initial consultation for new patients to discuss treatment options without any pressure.</p></div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you accept my insurance? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer"><p style="margin-top:1rem;">We work with most major insurance providers and offer flexible payment plans for out-of-pocket costs.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Free Consultation Funnel -->
+    <footer style="background: var(--secondary); color: var(--text-light); padding: 4rem 0 2rem;">
+        <div class="container">
+            <div style="background: var(--primary); padding: 3rem; border-radius: var(--radius-lg); text-align: center; margin-top: -8rem; margin-bottom: 4rem; position: relative; z-index: 10; box-shadow: var(--shadow-lg);">
+                <h2 style="color: white; margin-bottom: 1rem;">Ready to Transform Your Smile?</h2>
+                <p style="color: white; opacity: 0.9; margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto;">Claim your Free Consultation today. Limited spots available this week.</p>
+                <button class="btn" style="background: white; color: var(--primary); font-size: 1.125rem;" data-modal-target="appointmentModal">Claim Free Consultation</button>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 2rem; margin-bottom: 2rem;">
+                <div>
+                    <h3 style="color: white; font-size: 1.25rem;">PremiumDental</h3>
+                    <p style="opacity: 0.7;">Redefining patient care with modern technology and a gentle approach.</p>
+                </div>
+                <div>
+                    <h4 style="color: white;">Contact</h4>
+                    <p style="opacity: 0.7;">123 Smile Avenue<br>Cityville, ST 12345<br>123-456-7890</p>
+                </div>
+            </div>
+            <div style="text-align: center; opacity: 0.5; font-size: 0.875rem;">
+                &copy; 2026 Premium Dental Clinic. Demo Purpose Only.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    
+    <!-- Appointment Modal -->
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal">
+            <button class="modal-close">&times;</button>
+            <h3 style="margin-bottom: 0.5rem;">Book Your Visit</h3>
+            <p style="margin-bottom: 1.5rem; color: var(--text-muted);">Fill out the form below and we will contact you shortly to confirm your time.</p>
+            <form>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Treatment Interest</label>
+                    <select class="form-control">
+                        <option>General Checkup</option>
+                        <option>Cosmetic / Whitening</option>
+                        <option>Pain / Emergency</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Request Appointment</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal" style="text-align: center;">
+            <button class="modal-close">&times;</button>
+            <div style="width: 4rem; height: 4rem; background: var(--success); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.5rem;">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3>Demo Version</h3>
+            <p style="color: var(--text-muted); margin-top: 1rem;">In the customized production version, appointment requests will be processed automatically.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('successModal').classList.remove('active')" style="margin-top: 1.5rem;">Close</button>
+        </div>
+    </div>
+
+    <!-- Exit Intent Modal -->
+    <div class="modal-overlay" id="exitIntentModal">
+        <div class="modal" style="text-align: center;">
+            <button class="modal-close">&times;</button>
+            <h2 style="color: var(--warning); margin-bottom: 1rem;">Wait! Before You Go...</h2>
+            <p style="margin-bottom: 1.5rem;">Don't let uncertainty stop you from getting the care you need. Claim a <strong>FREE Checkup</strong> today.</p>
+            <button class="btn btn-primary btn-block" style="margin-bottom: 1rem;" onclick="document.getElementById('exitIntentModal').classList.remove('active'); document.getElementById('appointmentModal').classList.add('active');">Claim Free Checkup</button>
+            <button class="btn btn-outline btn-block" onclick="document.getElementById('exitIntentModal').classList.remove('active')">No Thanks</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
