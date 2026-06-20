@@ -168,4 +168,19 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // --- intl-tel-input Initialization ---
+    const phoneInputField = document.querySelector("#phone");
+    if (phoneInputField) {
+        window.intlTelInput(phoneInputField, {
+            utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+            initialCountry: "auto",
+            geoIpLookup: function(callback) {
+                fetch("https://ipapi.co/json")
+                  .then(function(res) { return res.json(); })
+                  .then(function(data) { callback(data.country_code); })
+                  .catch(function() { callback("us"); });
+            }
+        });
+    }
+
 });

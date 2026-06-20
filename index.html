@@ -66,6 +66,9 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
+    <!-- intl-tel-input CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css"/>
+    
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -139,9 +142,7 @@
                 </div>
             </div>
             <div class="hero-image-wrapper">
-                <div style="background: var(--border-color); height: 400px; display: flex; align-items: center; justify-content: center; color: var(--text-muted);">
-                    [Premium Doctor Image Placeholder]
-                </div>
+                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80" alt="Premium Dentist">
             </div>
         </div>
     </section>
@@ -221,14 +222,14 @@
             </div>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-img">[General Dentistry Image]</div>
+                    <div class="service-img"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=500&q=80" alt="General Dentistry"></div>
                     <div class="service-content">
                         <h3>General Dentistry</h3>
                         <p>Checkups, cleanings, and preventive care.</p>
                     </div>
                 </div>
                 <div class="service-card" style="border-color: var(--primary); box-shadow: var(--shadow-md);">
-                    <div class="service-img">[Cosmetic Image]</div>
+                    <div class="service-img"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=500&q=80" alt="Cosmetic Dentistry"></div>
                     <div class="service-content">
                         <h3 style="color: var(--primary);">Cosmetic Dentistry Showcase</h3>
                         <p>Veneers, whitening, and complete smile makeovers.</p>
@@ -236,14 +237,14 @@
                     </div>
                 </div>
                 <div class="service-card">
-                    <div class="service-img">[Kids Image]</div>
+                    <div class="service-img"><img src="https://images.unsplash.com/photo-1555212697-194d092e3b8f?auto=format&fit=crop&w=500&q=80" alt="Kids Dentistry"></div>
                     <div class="service-content">
                         <h3>Kids Dentistry</h3>
                         <p>Gentle, fun, and educational care for little ones.</p>
                     </div>
                 </div>
                 <div class="service-card">
-                    <div class="service-img">[Implants Image]</div>
+                    <div class="service-img"><img src="https://images.unsplash.com/photo-1606265752439-1e18d1844b3c?auto=format&fit=crop&w=500&q=80" alt="Dental Implants"></div>
                     <div class="service-content">
                         <h3>Dental Implants</h3>
                         <p>Permanent solutions for missing teeth.</p>
@@ -466,7 +467,7 @@
                 </div>
                 <div class="form-group">
                     <label>Phone Number</label>
-                    <input type="tel" class="form-control" required>
+                    <input type="tel" id="phone" class="form-control" required style="width: 100%;">
                 </div>
                 <div class="form-group">
                     <label>Treatment Interest</label>
@@ -506,6 +507,8 @@
         </div>
     </div>
 
+    <!-- intl-tel-input JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
